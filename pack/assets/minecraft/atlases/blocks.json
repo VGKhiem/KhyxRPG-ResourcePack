@@ -4,6 +4,16 @@
       "type": "directory",
       "source": "heart_of_sea_animated_weapon_set",
       "prefix": "heart_of_sea_animated_weapon_set/"
+    },
+    {
+      "type": "directory",
+      "source": "fairy_heart_zeref_animated_weapon_set",
+      "prefix": "fairy_heart_zeref_animated_weapon_set/"
+    },
+    {
+      "type": "directory",
+      "source": "cyberpunk_animated",
+      "prefix": "cyberpunk_animated/"
     }
   ]
 }
