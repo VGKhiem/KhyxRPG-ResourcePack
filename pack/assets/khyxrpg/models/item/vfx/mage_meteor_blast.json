@@ -1,0 +1,96 @@
+{
+  "credit": "KhyxRPG Dedicated 3D Volumetric Meteor Fireball Blast (Mage Skill 1)",
+  "textures": {
+    "0": "khyxrpg:item/vfx/mage_meteor_blast",
+    "particle": "khyxrpg:item/vfx/mage_meteor_blast"
+  },
+  "elements": [
+    {
+      "name": "blast_ns",
+      "from": [-4, -4, 7.98],
+      "to": [20, 20, 8.02],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "south": {"uv": [16, 0, 0, 16], "texture": "#0"}
+      }
+    },
+    {
+      "name": "blast_ew",
+      "from": [7.98, -4, -4],
+      "to": [8.02, 20, 20],
+      "faces": {
+        "east": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "west": {"uv": [16, 0, 0, 16], "texture": "#0"}
+      }
+    },
+    {
+      "name": "blast_diag1",
+      "from": [-3.5, -3.5, 7.98],
+      "to": [19.5, 19.5, 8.02],
+      "rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "south": {"uv": [16, 0, 0, 16], "texture": "#0"}
+      }
+    },
+    {
+      "name": "blast_diag2",
+      "from": [7.98, -3.5, -3.5],
+      "to": [8.02, 19.5, 19.5],
+      "rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
+      "faces": {
+        "east": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "west": {"uv": [16, 0, 0, 16], "texture": "#0"}
+      }
+    },
+    {
+      "name": "blast_horiz",
+      "from": [-4, 7.98, -4],
+      "to": [20, 8.02, 20],
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
+      }
+    },
+    {
+      "name": "blast_tilt_x1",
+      "from": [-3, 7.98, -3],
+      "to": [19, 8.02, 19],
+      "rotation": {"angle": 45, "axis": "x", "origin": [8, 8, 8]},
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
+      }
+    },
+    {
+      "name": "blast_tilt_x2",
+      "from": [-3, 7.98, -3],
+      "to": [19, 8.02, 19],
+      "rotation": {"angle": -45, "axis": "x", "origin": [8, 8, 8]},
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
+      }
+    },
+    {
+      "name": "blast_tilt_z1",
+      "from": [-3, 7.98, -3],
+      "to": [19, 8.02, 19],
+      "rotation": {"angle": 45, "axis": "z", "origin": [8, 8, 8]},
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
+      }
+    },
+    {
+      "name": "blast_tilt_z2",
+      "from": [-3, 7.98, -3],
+      "to": [19, 8.02, 19],
+      "rotation": {"angle": -45, "axis": "z", "origin": [8, 8, 8]},
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
+      }
+    }
+  ]
+}

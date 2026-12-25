@@ -1,0 +1,48 @@
+{
+  "credit": "KhyxRPG Dedicated 3D Fiery Shockwave Crown (Mage Skill 1)",
+  "textures": {
+    "0": "khyxrpg:item/vfx/mage_meteor_shockwave",
+    "particle": "khyxrpg:item/vfx/mage_meteor_shockwave"
+  },
+  "elements": [
+    {
+      "name": "shock_ground_main",
+      "from": [-8, 8.02, -8],
+      "to": [24, 8.05, 24],
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
+      }
+    },
+    {
+      "name": "shock_ground_upper",
+      "from": [-6, 8.55, -6],
+      "to": [22, 8.58, 22],
+      "rotation": {"angle": 45, "axis": "y", "origin": [8, 8.56, 8]},
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
+      }
+    },
+    {
+      "name": "shock_tilt_x",
+      "from": [-6.5, 8.30, -6.5],
+      "to": [22.5, 8.33, 22.5],
+      "rotation": {"angle": 22.5, "axis": "x", "origin": [8, 8.31, 8]},
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
+      }
+    },
+    {
+      "name": "shock_tilt_z",
+      "from": [-6.5, 8.30, -6.5],
+      "to": [22.5, 8.33, 22.5],
+      "rotation": {"angle": -22.5, "axis": "z", "origin": [8, 8.31, 8]},
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
+      }
+    }
+  ]
+}
