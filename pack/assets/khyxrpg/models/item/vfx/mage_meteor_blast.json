@@ -1,96 +1,15 @@
 {
-  "credit": "KhyxRPG Dedicated 3D Volumetric Meteor Fireball Blast (Mage Skill 1)",
+  "credit": "SamusDev-Style 3D Inverted-Hull Anime Fireball Orb (Mage Skill 1)",
   "textures": {
-    "0": "khyxrpg:item/vfx/mage_meteor_blast",
-    "particle": "khyxrpg:item/vfx/mage_meteor_blast"
+    "0": "khyxrpg:item/vfx/mage_meteor_palette",
+    "particle": "khyxrpg:item/vfx/mage_meteor_palette"
   },
   "elements": [
-    {
-      "name": "blast_ns",
-      "from": [-4, -4, 7.98],
-      "to": [20, 20, 8.02],
-      "faces": {
-        "north": {"uv": [0, 0, 16, 16], "texture": "#0"},
-        "south": {"uv": [16, 0, 0, 16], "texture": "#0"}
-      }
-    },
-    {
-      "name": "blast_ew",
-      "from": [7.98, -4, -4],
-      "to": [8.02, 20, 20],
-      "faces": {
-        "east": {"uv": [0, 0, 16, 16], "texture": "#0"},
-        "west": {"uv": [16, 0, 0, 16], "texture": "#0"}
-      }
-    },
-    {
-      "name": "blast_diag1",
-      "from": [-3.5, -3.5, 7.98],
-      "to": [19.5, 19.5, 8.02],
-      "rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
-      "faces": {
-        "north": {"uv": [0, 0, 16, 16], "texture": "#0"},
-        "south": {"uv": [16, 0, 0, 16], "texture": "#0"}
-      }
-    },
-    {
-      "name": "blast_diag2",
-      "from": [7.98, -3.5, -3.5],
-      "to": [8.02, 19.5, 19.5],
-      "rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
-      "faces": {
-        "east": {"uv": [0, 0, 16, 16], "texture": "#0"},
-        "west": {"uv": [16, 0, 0, 16], "texture": "#0"}
-      }
-    },
-    {
-      "name": "blast_horiz",
-      "from": [-4, 7.98, -4],
-      "to": [20, 8.02, 20],
-      "faces": {
-        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
-        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
-      }
-    },
-    {
-      "name": "blast_tilt_x1",
-      "from": [-3, 7.98, -3],
-      "to": [19, 8.02, 19],
-      "rotation": {"angle": 45, "axis": "x", "origin": [8, 8, 8]},
-      "faces": {
-        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
-        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
-      }
-    },
-    {
-      "name": "blast_tilt_x2",
-      "from": [-3, 7.98, -3],
-      "to": [19, 8.02, 19],
-      "rotation": {"angle": -45, "axis": "x", "origin": [8, 8, 8]},
-      "faces": {
-        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
-        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
-      }
-    },
-    {
-      "name": "blast_tilt_z1",
-      "from": [-3, 7.98, -3],
-      "to": [19, 8.02, 19],
-      "rotation": {"angle": 45, "axis": "z", "origin": [8, 8, 8]},
-      "faces": {
-        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
-        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
-      }
-    },
-    {
-      "name": "blast_tilt_z2",
-      "from": [-3, 7.98, -3],
-      "to": [19, 8.02, 19],
-      "rotation": {"angle": -45, "axis": "z", "origin": [8, 8, 8]},
-      "faces": {
-        "up": {"uv": [0, 0, 16, 16], "texture": "#0"},
-        "down": {"uv": [0, 16, 16, 0], "texture": "#0"}
-      }
-    }
+    {"name":"orb_core_a","from":[4.8,4.8,4.8],"to":[11.2,11.2,11.2],"shade":false,"faces":{"north":{"uv":[0.25,0.25,1.75,3.75],"texture":"#0"},"south":{"uv":[0.25,0.25,1.75,3.75],"texture":"#0"},"east":{"uv":[0.25,0.25,1.75,3.75],"texture":"#0"},"west":{"uv":[0.25,0.25,1.75,3.75],"texture":"#0"},"up":{"uv":[0.25,0.25,1.75,3.75],"texture":"#0"},"down":{"uv":[0.25,0.25,1.75,3.75],"texture":"#0"}}},
+    {"name":"orb_core_b","from":[4.5,4.5,4.5],"to":[11.5,11.5,11.5],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"south":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"east":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"west":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"up":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"down":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"}}},
+    {"name":"orb_core_c","from":[4.6,4.6,4.6],"to":[11.4,11.4,11.4],"shade":false,"rotation":{"angle":45,"axis":"x","origin":[8,8,8]},"faces":{"north":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"south":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"east":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"west":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"up":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"},"down":{"uv":[2.25,0.25,3.75,3.75],"texture":"#0"}}},
+    {"name":"orb_hull_orange","from":[12.2,12.2,12.2],"to":[3.8,3.8,3.8],"shade":false,"faces":{"north":{"uv":[4.25,0.25,5.75,3.75],"texture":"#0"},"south":{"uv":[4.25,0.25,5.75,3.75],"texture":"#0"},"east":{"uv":[4.25,0.25,5.75,3.75],"texture":"#0"},"west":{"uv":[4.25,0.25,5.75,3.75],"texture":"#0"},"up":{"uv":[4.25,0.25,5.75,3.75],"texture":"#0"},"down":{"uv":[4.25,0.25,5.75,3.75],"texture":"#0"}}},
+    {"name":"orb_hull_red","from":[12.5,12.5,12.5],"to":[3.5,3.5,3.5],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[6.25,0.25,7.75,3.75],"texture":"#0"},"south":{"uv":[6.25,0.25,7.75,3.75],"texture":"#0"},"east":{"uv":[6.25,0.25,7.75,3.75],"texture":"#0"},"west":{"uv":[6.25,0.25,7.75,3.75],"texture":"#0"},"up":{"uv":[6.25,0.25,7.75,3.75],"texture":"#0"},"down":{"uv":[6.25,0.25,7.75,3.75],"texture":"#0"}}},
+    {"name":"orb_hull_dark","from":[12.8,12.8,12.8],"to":[3.2,3.2,3.2],"shade":false,"rotation":{"angle":45,"axis":"x","origin":[8,8,8]},"faces":{"north":{"uv":[8.25,0.25,9.75,3.75],"texture":"#0"},"south":{"uv":[8.25,0.25,9.75,3.75],"texture":"#0"},"east":{"uv":[8.25,0.25,9.75,3.75],"texture":"#0"},"west":{"uv":[8.25,0.25,9.75,3.75],"texture":"#0"},"up":{"uv":[8.25,0.25,9.75,3.75],"texture":"#0"},"down":{"uv":[8.25,0.25,9.75,3.75],"texture":"#0"}}}
   ]
 }
