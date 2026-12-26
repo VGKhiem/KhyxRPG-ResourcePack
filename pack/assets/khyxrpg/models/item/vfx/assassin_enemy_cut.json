@@ -1,0 +1,21 @@
+{
+  "credit": "KhyxRPG Razor Crimson-Gold & Shadow Enemy Slash Mark (Assassin Skill 1)",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "khyxrpg:item/vfx/assassin_slash_needle",
+    "1": "khyxrpg:item/vfx/assassin_dash_palette",
+    "particle": "#0"
+  },
+  "elements": [
+    {"name":"cut_xy_a","from":[-13.5,6,7.96],"to":[29.5,10,8],"shade":false,"rotation":{"angle":45,"axis":"z","origin":[8,8,8]},"faces":{"north":{"uv":[0,0.1,16,7.9],"texture":"#0"},"south":{"uv":[16,0.1,0,7.9],"texture":"#0"}}},
+    {"name":"cut_xy_b","from":[-12,6.2,8.03],"to":[28,9.8,8.07],"shade":false,"rotation":{"angle":-22.5,"axis":"z","origin":[8,8,8]},"faces":{"north":{"uv":[16,0.1,0,7.9],"texture":"#0"},"south":{"uv":[0,0.1,16,7.9],"texture":"#0"}}},
+    {"name":"cut_xy_d","from":[-11,6.4,8.1],"to":[27,9.6,8.14],"shade":false,"rotation":{"angle":-45,"axis":"z","origin":[8,8,8]},"faces":{"north":{"uv":[0,8.1,16,15.9],"texture":"#0"},"south":{"uv":[16,8.1,0,15.9],"texture":"#0"}}},
+    {"name":"cut_zy_a","from":[7.96,6,-13.5],"to":[8,10,29.5],"shade":false,"rotation":{"angle":45,"axis":"x","origin":[8,8,8]},"faces":{"east":{"uv":[0,0.1,16,7.9],"texture":"#0"},"west":{"uv":[16,0.1,0,7.9],"texture":"#0"}}},
+    {"name":"cut_zy_b","from":[8.03,6.2,-12],"to":[8.07,9.8,28],"shade":false,"rotation":{"angle":-22.5,"axis":"x","origin":[8,8,8]},"faces":{"east":{"uv":[16,0.1,0,7.9],"texture":"#0"},"west":{"uv":[0,0.1,16,7.9],"texture":"#0"}}},
+    {"name":"cut_zy_d","from":[8.1,6.4,-11],"to":[8.14,9.6,27],"shade":false,"rotation":{"angle":-45,"axis":"x","origin":[8,8,8]},"faces":{"east":{"uv":[16,8.1,0,15.9],"texture":"#0"},"west":{"uv":[0,8.1,16,15.9],"texture":"#0"}}},
+    {"name":"cspk_0","from":[-2.36,14.64,3.64],"to":[-1.64,15.36,4.36],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[-2,15,4]},"faces":{"north":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"south":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"east":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"west":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"up":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"down":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"}}},
+    {"name":"cspk_1","from":[17.64,14.14,11.14],"to":[18.36,14.86,11.86],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[18,14.5,11.5]},"faces":{"north":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"south":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"east":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"west":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"up":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"down":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"}}},
+    {"name":"cspk_2","from":[2.14,2.14,14.64],"to":[2.86,2.86,15.36],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[2.5,2.5,15]},"faces":{"north":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"south":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"east":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"west":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"up":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"down":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"}}},
+    {"name":"cspk_3","from":[13.64,2.64,1.14],"to":[14.36,3.36,1.86],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[14,3,1.5]},"faces":{"north":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"south":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"east":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"west":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"up":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"down":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"}}}
+  ]
+}
