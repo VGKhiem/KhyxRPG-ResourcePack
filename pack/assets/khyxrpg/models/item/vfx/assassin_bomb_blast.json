@@ -1,0 +1,98 @@
+{
+  "credit": "KhyxRPG SamusDev-Style Assassin VFX",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "khyxrpg:item/vfx/assassin_bomb_palette",
+    "particle": "#0"
+  },
+  "elements": [
+    {
+      "name": "orb_core_a",
+      "from": [4.8, 4.8, 4.8],
+      "to": [11.2, 11.2, 11.2],
+      "shade": false,
+      "faces": {
+        "north": {"uv": [0.2, 0.2, 1.8, 1.8], "texture": "#0"},
+        "east":  {"uv": [0.2, 0.2, 1.8, 1.8], "texture": "#0"},
+        "south": {"uv": [0.2, 0.2, 1.8, 1.8], "texture": "#0"},
+        "west":  {"uv": [0.2, 0.2, 1.8, 1.8], "texture": "#0"},
+        "up":    {"uv": [0.2, 0.2, 1.8, 1.8], "texture": "#0"},
+        "down":  {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"}
+      }
+    },
+    {
+      "name": "orb_core_b",
+      "from": [4.5, 4.5, 4.5],
+      "to": [11.5, 11.5, 11.5],
+      "shade": false,
+      "rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
+      "faces": {
+        "north": {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"},
+        "east":  {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"},
+        "south": {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"},
+        "west":  {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"},
+        "up":    {"uv": [0.2, 0.2, 1.8, 1.8], "texture": "#0"},
+        "down":  {"uv": [4.2, 0.2, 5.8, 1.8], "texture": "#0"}
+      }
+    },
+    {
+      "name": "orb_core_c",
+      "from": [4.6, 4.6, 4.6],
+      "to": [11.4, 11.4, 11.4],
+      "shade": false,
+      "rotation": {"angle": 45, "axis": "x", "origin": [8, 8, 8]},
+      "faces": {
+        "north": {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"},
+        "east":  {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"},
+        "south": {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"},
+        "west":  {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"},
+        "up":    {"uv": [0.2, 0.2, 1.8, 1.8], "texture": "#0"},
+        "down":  {"uv": [4.2, 0.2, 5.8, 1.8], "texture": "#0"}
+      }
+    },
+    {
+      "name": "orb_hull_1",
+      "from": [12.2, 12.2, 12.2],
+      "to": [3.8, 3.8, 3.8],
+      "shade": false,
+      "faces": {
+        "north": {"uv": [4.2, 0.2, 5.8, 1.8], "texture": "#0"},
+        "east":  {"uv": [4.2, 0.2, 5.8, 1.8], "texture": "#0"},
+        "south": {"uv": [4.2, 0.2, 5.8, 1.8], "texture": "#0"},
+        "west":  {"uv": [4.2, 0.2, 5.8, 1.8], "texture": "#0"},
+        "up":    {"uv": [2.2, 0.2, 3.8, 1.8], "texture": "#0"},
+        "down":  {"uv": [6.2, 0.2, 7.8, 1.8], "texture": "#0"}
+      }
+    },
+    {
+      "name": "orb_hull_2",
+      "from": [12.5, 12.5, 12.5],
+      "to": [3.5, 3.5, 3.5],
+      "shade": false,
+      "rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
+      "faces": {
+        "north": {"uv": [6.2, 0.2, 7.8, 1.8], "texture": "#0"},
+        "east":  {"uv": [6.2, 0.2, 7.8, 1.8], "texture": "#0"},
+        "south": {"uv": [6.2, 0.2, 7.8, 1.8], "texture": "#0"},
+        "west":  {"uv": [6.2, 0.2, 7.8, 1.8], "texture": "#0"},
+        "up":    {"uv": [4.2, 0.2, 5.8, 1.8], "texture": "#0"},
+        "down":  {"uv": [8.2, 0.2, 9.8, 1.8], "texture": "#0"}
+      }
+    },
+    {
+      "name": "orb_hull_3",
+      "from": [12.8, 12.8, 12.8],
+      "to": [3.2, 3.2, 3.2],
+      "shade": false,
+      "rotation": {"angle": 45, "axis": "x", "origin": [8, 8, 8]},
+      "faces": {
+        "north": {"uv": [10.2, 2.2, 11.8, 3.8], "texture": "#0"},
+        "east":  {"uv": [10.2, 2.2, 11.8, 3.8], "texture": "#0"},
+        "south": {"uv": [10.2, 2.2, 11.8, 3.8], "texture": "#0"},
+        "west":  {"uv": [10.2, 2.2, 11.8, 3.8], "texture": "#0"},
+        "up":    {"uv": [8.2, 0.2, 9.8, 1.8], "texture": "#0"},
+        "down":  {"uv": [10.2, 2.2, 11.8, 3.8], "texture": "#0"}
+      }
+    }
+  ]
+}
