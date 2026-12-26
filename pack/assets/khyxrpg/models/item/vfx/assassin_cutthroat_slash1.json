@@ -1,0 +1,21 @@
+{
+  "credit": "KhyxRPG Cutthroat Combo Part 1 Twin Sweeping Crimson-Shadow Scythe Slash",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "khyxrpg:item/vfx/assassin_cutthroat_crescent",
+    "1": "khyxrpg:item/vfx/assassin_cutthroat_palette",
+    "particle": "#0"
+  },
+  "elements": [
+    {"name":"s1_arc_a","from":[-15.6,7.98,-15.6],"to":[31.6,8.02,31.6],"shade":false,"rotation":{"angle":22.5,"axis":"z","origin":[8,8,8]},"faces":{"up":{"uv":[0,0,16,16],"texture":"#0"},"down":{"uv":[16,0,0,16],"texture":"#0"}}},
+    {"name":"s1_arc_b","from":[-14.8,8.12,-14.8],"to":[30.8,8.16,30.8],"shade":false,"rotation":{"angle":-22.5,"axis":"z","origin":[8,8,8]},"faces":{"up":{"uv":[16,0,0,16],"rotation":90,"texture":"#0"},"down":{"uv":[0,0,16,16],"rotation":90,"texture":"#0"}}},
+    {"name":"s1_arc_c","from":[-13,9.6,-13],"to":[29,9.64,29],"shade":false,"rotation":{"angle":22.5,"axis":"z","origin":[8,8,8]},"faces":{"up":{"uv":[0,0,16,16],"texture":"#0"},"down":{"uv":[16,0,0,16],"texture":"#0"}}},
+    {"name":"s1_arc_d","from":[-12.6,6.4,-12.6],"to":[28.6,6.44,28.6],"shade":false,"rotation":{"angle":-22.5,"axis":"z","origin":[8,8,8]},"faces":{"up":{"uv":[16,0,0,16],"rotation":90,"texture":"#0"},"down":{"uv":[0,0,16,16],"rotation":90,"texture":"#0"}}},
+    {"name":"s1sp_0","from":[-8.52,13.48,1.48],"to":[-7.48,14.52,2.52],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[-8,14,2]},"faces":{"north":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"south":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"east":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"west":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"up":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"down":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"}}},
+    {"name":"s1sp_1","from":[23.6,14.6,11.6],"to":[24.4,15.4,12.4],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[24,15,12]},"faces":{"north":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"south":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"east":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"west":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"up":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"down":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"}}},
+    {"name":"s1sp_2","from":[-0.52,2.48,21.48],"to":[0.52,3.52,22.52],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[0,3,22]},"faces":{"north":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"south":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"east":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"west":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"up":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"down":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"}}},
+    {"name":"s1sp_3","from":[17.6,3.6,-6.4],"to":[18.4,4.4,-5.6],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[18,4,-6]},"faces":{"north":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"south":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"east":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"west":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"up":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"},"down":{"uv":[14.2,0.2,15.8,1.8],"texture":"#1"}}},
+    {"name":"s1sp_4","from":[7.48,16.48,23.48],"to":[8.52,17.52,24.52],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,17,24]},"faces":{"north":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"south":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"east":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"west":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"up":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"down":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"}}},
+    {"name":"s1sp_5","from":[5.6,1.6,-9.4],"to":[6.4,2.4,-8.6],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[6,2,-9]},"faces":{"north":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"south":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"east":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"west":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"up":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"},"down":{"uv":[10.2,0.2,11.8,1.8],"texture":"#1"}}}
+  ]
+}
