@@ -1,11 +1,7 @@
 {
-  "credit": "SamusDev Rain of Arrows Target Seal",
-  "ambientocclusion": false,
+  "parent": "khyxrpg:item/vfx/template_ground",
   "textures": {
     "0": "khyxrpg:item/vfx/archer_rain_seal",
-    "particle": "#0"
-  },
-  "elements": [
-    {"name":"rseal","from":[-15.5,0.3,-15.5],"to":[31.5,0.34,31.5],"shade":false,"faces":{"up":{"uv":[0,0,16,16],"texture":"#0"},"down":{"uv":[16,0,0,16],"texture":"#0"}}}
-  ]
+    "particle": "khyxrpg:item/vfx/archer_rain_seal"
+  }
 }
