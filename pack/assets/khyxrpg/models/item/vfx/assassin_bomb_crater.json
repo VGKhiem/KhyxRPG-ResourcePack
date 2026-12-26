@@ -1,7 +1,0 @@
-{
-  "parent": "khyxrpg:item/vfx/template_ground",
-  "textures": {
-    "0": "khyxrpg:item/vfx/assassin_bomb_crater",
-    "particle": "khyxrpg:item/vfx/assassin_bomb_crater"
-  }
-}

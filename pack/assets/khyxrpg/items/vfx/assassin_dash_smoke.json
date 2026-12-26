@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "khyxrpg:item/vfx/assassin_blink_x"
+    "model": "khyxrpg:item/vfx/assassin_dash_smoke"
   }
 }
