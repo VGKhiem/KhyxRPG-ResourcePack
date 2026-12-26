@@ -1,47 +1,17 @@
 {
-  "credit": "KhyxRPG 3D Multi-Cross Pixel Art Arrow (archer_arrow_basic)",
+  "credit": "SamusDev 3D Quickshot Emerald-Gold Wind Arrow",
+  "ambientocclusion": false,
   "textures": {
-    "0": "khyxrpg:item/vfx/archer_arrow_basic",
-    "particle": "khyxrpg:item/vfx/archer_arrow_basic"
+    "0": "khyxrpg:item/vfx/archer_wind_palette",
+    "particle": "#0"
   },
   "elements": [
-    {
-      "name": "plane_horizontal",
-      "from": [ 2.5, 8.0, 0.0 ],
-      "to": [ 13.5, 8.05, 16.0 ],
-      "faces": {
-        "up": { "uv": [ 0, 0, 16, 16 ], "texture": "#0" },
-        "down": { "uv": [ 0, 16, 16, 0 ], "texture": "#0" }
-      }
-    },
-    {
-      "name": "plane_vertical",
-      "from": [ 8.0, 2.5, 0.0 ],
-      "to": [ 8.05, 13.5, 16.0 ],
-      "faces": {
-        "east": { "uv": [ 0, 0, 16, 16 ], "rotation": 270, "texture": "#0" },
-        "west": { "uv": [ 0, 0, 16, 16 ], "rotation": 90, "texture": "#0" }
-      }
-    },
-    {
-      "name": "plane_diag1",
-      "from": [ 2.5, 8.0, 0.0 ],
-      "to": [ 13.5, 8.05, 16.0 ],
-      "rotation": { "angle": 45, "axis": "z", "origin": [ 8, 8, 8 ] },
-      "faces": {
-        "up": { "uv": [ 0, 0, 16, 16 ], "texture": "#0" },
-        "down": { "uv": [ 0, 16, 16, 0 ], "texture": "#0" }
-      }
-    },
-    {
-      "name": "plane_diag2",
-      "from": [ 2.5, 8.0, 0.0 ],
-      "to": [ 13.5, 8.05, 16.0 ],
-      "rotation": { "angle": -45, "axis": "z", "origin": [ 8, 8, 8 ] },
-      "faces": {
-        "up": { "uv": [ 0, 0, 16, 16 ], "texture": "#0" },
-        "down": { "uv": [ 0, 16, 16, 0 ], "texture": "#0" }
-      }
-    }
+    {"name":"qs_sh","from":[7.55,7.55,3.5],"to":[8.45,8.45,14.5],"shade":false,"faces":{"north":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"south":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"east":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"west":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"up":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"down":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"}}},
+    {"name":"qs_hd_c","from":[6.85,7.45,0.4],"to":[9.15,8.55,4.8],"shade":false,"faces":{"north":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"south":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"east":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"west":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"up":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"down":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"}}},
+    {"name":"qs_hd_h","from":[9.4,8.8,5.05],"to":[6.6,7.2,0.15],"shade":false,"faces":{"north":{"uv":[10.2,0.2,11.8,1.8],"texture":"#0"},"south":{"uv":[10.2,0.2,11.8,1.8],"texture":"#0"},"east":{"uv":[10.2,0.2,11.8,1.8],"texture":"#0"},"west":{"uv":[10.2,0.2,11.8,1.8],"texture":"#0"},"up":{"uv":[10.2,0.2,11.8,1.8],"texture":"#0"},"down":{"uv":[10.2,0.2,11.8,1.8],"texture":"#0"}}},
+    {"name":"qs_hd2","from":[7.45,6.85,0.6],"to":[8.55,9.15,4.6],"shade":false,"faces":{"north":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"south":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"east":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"west":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"up":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"down":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"}}},
+    {"name":"qs_fl1","from":[6.3,7.78,11.2],"to":[9.7,8.22,15.2],"shade":false,"rotation":{"angle":45,"axis":"z","origin":[8,8,8]},"faces":{"north":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"south":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"east":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"west":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"up":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"down":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"}}},
+    {"name":"qs_fl2","from":[6.3,7.78,11.2],"to":[9.7,8.22,15.2],"shade":false,"rotation":{"angle":-45,"axis":"z","origin":[8,8,8]},"faces":{"north":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"south":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"east":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"west":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"up":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"down":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"}}},
+    {"name":"qs_wk","from":[7.72,7.72,14.5],"to":[8.28,8.28,21],"shade":false,"faces":{"north":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"south":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"east":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"west":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"up":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"down":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"}}}
   ]
 }

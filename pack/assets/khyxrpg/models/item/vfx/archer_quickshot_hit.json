@@ -1,0 +1,15 @@
+{
+  "credit": "SamusDev Quickshot Hit-Confirm Starburst",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "khyxrpg:item/vfx/archer_wind_palette",
+    "particle": "#0"
+  },
+  "elements": [
+    {"name":"qhc_c","from":[5.8,5.8,5.8],"to":[10.2,10.2,10.2],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"south":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"east":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"west":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"up":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"},"down":{"uv":[0.2,0.2,1.8,1.8],"texture":"#0"}}},
+    {"name":"qhc_h","from":[10.55,10.55,10.55],"to":[5.45,5.45,5.45],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"south":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"east":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"west":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"up":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"},"down":{"uv":[6.2,0.2,7.8,1.8],"texture":"#0"}}},
+    {"name":"qhs1","from":[-6,7.2,7.2],"to":[22,8.8,8.8],"shade":false,"rotation":{"angle":45,"axis":"z","origin":[8,8,8]},"faces":{"north":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"south":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"east":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"west":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"up":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"down":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"}}},
+    {"name":"qhs2","from":[-6,7.2,7.2],"to":[22,8.8,8.8],"shade":false,"rotation":{"angle":-45,"axis":"z","origin":[8,8,8]},"faces":{"north":{"uv":[4.2,0.2,5.8,1.8],"texture":"#0"},"south":{"uv":[4.2,0.2,5.8,1.8],"texture":"#0"},"east":{"uv":[4.2,0.2,5.8,1.8],"texture":"#0"},"west":{"uv":[4.2,0.2,5.8,1.8],"texture":"#0"},"up":{"uv":[4.2,0.2,5.8,1.8],"texture":"#0"},"down":{"uv":[4.2,0.2,5.8,1.8],"texture":"#0"}}},
+    {"name":"qhs3","from":[7.2,7.2,-6],"to":[8.8,8.8,22],"shade":false,"rotation":{"angle":45,"axis":"x","origin":[8,8,8]},"faces":{"north":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"south":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"east":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"west":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"up":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"},"down":{"uv":[2.2,0.2,3.8,1.8],"texture":"#0"}}}
+  ]
+}
