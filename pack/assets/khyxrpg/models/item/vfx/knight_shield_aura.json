@@ -1,0 +1,36 @@
+{
+  "credit": "SamusDev 1-Entity 3D Swirling Golden-Ivory Protective Aura Cage (Knight Skill 2)",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "khyxrpg:item/vfx/knight_shield_aura",
+    "particle": "#0"
+  },
+  "elements": [
+    {"name":"sa_mid_n","from":[2.45,2.5,-5.42],"to":[13.55,13.5,-5.38],"shade":false,"faces":{"north":{"uv":[0,4,2,12],"texture":"#0"},"south":{"uv":[2,4,0,12],"texture":"#0"}}},
+    {"name":"sa_mid_nw","from":[2.45,2.5,-5.42],"to":[13.55,13.5,-5.38],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[2,4,4,12],"texture":"#0"},"south":{"uv":[4,4,2,12],"texture":"#0"}}},
+    {"name":"sa_mid_w","from":[-5.42,2.5,2.45],"to":[-5.38,13.5,13.55],"shade":false,"faces":{"west":{"uv":[4,4,6,12],"texture":"#0"},"east":{"uv":[6,4,4,12],"texture":"#0"}}},
+    {"name":"sa_mid_sw","from":[2.45,2.5,21.38],"to":[13.55,13.5,21.42],"shade":false,"rotation":{"angle":-45,"axis":"y","origin":[8,8,8]},"faces":{"south":{"uv":[6,4,8,12],"texture":"#0"},"north":{"uv":[8,4,6,12],"texture":"#0"}}},
+    {"name":"sa_mid_s","from":[2.45,2.5,21.38],"to":[13.55,13.5,21.42],"shade":false,"faces":{"south":{"uv":[8,4,10,12],"texture":"#0"},"north":{"uv":[10,4,8,12],"texture":"#0"}}},
+    {"name":"sa_mid_se","from":[2.45,2.5,21.38],"to":[13.55,13.5,21.42],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"south":{"uv":[10,4,12,12],"texture":"#0"},"north":{"uv":[12,4,10,12],"texture":"#0"}}},
+    {"name":"sa_mid_e","from":[21.38,2.5,2.45],"to":[21.42,13.5,13.55],"shade":false,"faces":{"east":{"uv":[12,4,14,12],"texture":"#0"},"west":{"uv":[14,4,12,12],"texture":"#0"}}},
+    {"name":"sa_mid_ne","from":[2.45,2.5,-5.42],"to":[13.55,13.5,-5.38],"shade":false,"rotation":{"angle":-45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[14,4,16,12],"texture":"#0"},"south":{"uv":[16,4,14,12],"texture":"#0"}}},
+    {"name":"sa_top_n","from":[3.609,10.5,-2.62],"to":[12.391,19.5,-2.58],"shade":false,"faces":{"north":{"uv":[6,0,8,7.5],"texture":"#0"},"south":{"uv":[8,0,6,7.5],"texture":"#0"}}},
+    {"name":"sa_top_nw","from":[3.609,10.5,-2.62],"to":[12.391,19.5,-2.58],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[8,0,10,7.5],"texture":"#0"},"south":{"uv":[10,0,8,7.5],"texture":"#0"}}},
+    {"name":"sa_top_w","from":[-2.62,10.5,3.609],"to":[-2.58,19.5,12.391],"shade":false,"faces":{"west":{"uv":[10,0,12,7.5],"texture":"#0"},"east":{"uv":[12,0,10,7.5],"texture":"#0"}}},
+    {"name":"sa_top_sw","from":[3.609,10.5,18.58],"to":[12.391,19.5,18.62],"shade":false,"rotation":{"angle":-45,"axis":"y","origin":[8,8,8]},"faces":{"south":{"uv":[12,0,14,7.5],"texture":"#0"},"north":{"uv":[14,0,12,7.5],"texture":"#0"}}},
+    {"name":"sa_top_s","from":[3.609,10.5,18.58],"to":[12.391,19.5,18.62],"shade":false,"faces":{"south":{"uv":[14,0,16,7.5],"texture":"#0"},"north":{"uv":[16,0,14,7.5],"texture":"#0"}}},
+    {"name":"sa_top_se","from":[3.609,10.5,18.58],"to":[12.391,19.5,18.62],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"south":{"uv":[0,0,2,7.5],"texture":"#0"},"north":{"uv":[2,0,0,7.5],"texture":"#0"}}},
+    {"name":"sa_top_e","from":[18.58,10.5,3.609],"to":[18.62,19.5,12.391],"shade":false,"faces":{"east":{"uv":[2,0,4,7.5],"texture":"#0"},"west":{"uv":[4,0,2,7.5],"texture":"#0"}}},
+    {"name":"sa_top_ne","from":[3.609,10.5,-2.62],"to":[12.391,19.5,-2.58],"shade":false,"rotation":{"angle":-45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[4,0,6,7.5],"texture":"#0"},"south":{"uv":[6,0,4,7.5],"texture":"#0"}}},
+    {"name":"sa_bot_n","from":[3.609,-3.5,-2.62],"to":[12.391,5.5,-2.58],"shade":false,"faces":{"north":{"uv":[10,8.5,12,16],"texture":"#0"},"south":{"uv":[12,8.5,10,16],"texture":"#0"}}},
+    {"name":"sa_bot_nw","from":[3.609,-3.5,-2.62],"to":[12.391,5.5,-2.58],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[12,8.5,14,16],"texture":"#0"},"south":{"uv":[14,8.5,12,16],"texture":"#0"}}},
+    {"name":"sa_bot_w","from":[-2.62,-3.5,3.609],"to":[-2.58,5.5,12.391],"shade":false,"faces":{"west":{"uv":[14,8.5,16,16],"texture":"#0"},"east":{"uv":[16,8.5,14,16],"texture":"#0"}}},
+    {"name":"sa_bot_sw","from":[3.609,-3.5,18.58],"to":[12.391,5.5,18.62],"shade":false,"rotation":{"angle":-45,"axis":"y","origin":[8,8,8]},"faces":{"south":{"uv":[0,8.5,2,16],"texture":"#0"},"north":{"uv":[2,8.5,0,16],"texture":"#0"}}},
+    {"name":"sa_bot_s","from":[3.609,-3.5,18.58],"to":[12.391,5.5,18.62],"shade":false,"faces":{"south":{"uv":[2,8.5,4,16],"texture":"#0"},"north":{"uv":[4,8.5,2,16],"texture":"#0"}}},
+    {"name":"sa_bot_se","from":[3.609,-3.5,18.58],"to":[12.391,5.5,18.62],"shade":false,"rotation":{"angle":45,"axis":"y","origin":[8,8,8]},"faces":{"south":{"uv":[4,8.5,6,16],"texture":"#0"},"north":{"uv":[6,8.5,4,16],"texture":"#0"}}},
+    {"name":"sa_bot_e","from":[18.58,-3.5,3.609],"to":[18.62,5.5,12.391],"shade":false,"faces":{"east":{"uv":[6,8.5,8,16],"texture":"#0"},"west":{"uv":[8,8.5,6,16],"texture":"#0"}}},
+    {"name":"sa_bot_ne","from":[3.609,-3.5,-2.62],"to":[12.391,5.5,-2.58],"shade":false,"rotation":{"angle":-45,"axis":"y","origin":[8,8,8]},"faces":{"north":{"uv":[8,8.5,10,16],"texture":"#0"},"south":{"uv":[10,8.5,8,16],"texture":"#0"}}},
+    {"name":"sa_diag1","from":[-4.5,7.98,-4.5],"to":[20.5,8.02,20.5],"shade":false,"rotation":{"angle":22.5,"axis":"x","origin":[8,8,8]},"faces":{"up":{"uv":[0,2,16,14],"texture":"#0"},"down":{"uv":[16,2,0,14],"texture":"#0"}}},
+    {"name":"sa_diag2","from":[-3.5,7.98,-3.5],"to":[19.5,8.02,19.5],"shade":false,"rotation":{"angle":-22.5,"axis":"z","origin":[8,8,8]},"faces":{"up":{"uv":[0,4,16,16],"texture":"#0"},"down":{"uv":[16,4,0,16],"texture":"#0"}}}
+  ]
+}

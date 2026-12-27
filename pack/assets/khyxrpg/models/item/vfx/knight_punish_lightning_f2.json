@@ -1,0 +1,32 @@
+{
+  "credit": "SamusDev Sharp Golden Forked Lightning Bolt (Knight Skill 1 f2)",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "khyxrpg:item/vfx/knight_punish_bolt_f2",
+    "particle": "#0"
+  },
+  "elements": [
+    {
+      "name": "bolt_plane_a",
+      "from": [-4, -12, 7.98],
+      "to": [20, 32, 8.02],
+      "shade": false,
+      "rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8]},
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+        "south": {"uv": [16, 0, 0, 16], "texture": "#0"}
+      }
+    },
+    {
+      "name": "bolt_plane_b",
+      "from": [-4, -12, 7.98],
+      "to": [20, 32, 8.02],
+      "shade": false,
+      "rotation": {"angle": -45, "axis": "y", "origin": [8, 8, 8]},
+      "faces": {
+        "north": {"uv": [16, 0, 0, 16], "texture": "#0"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#0"}
+      }
+    }
+  ]
+}
