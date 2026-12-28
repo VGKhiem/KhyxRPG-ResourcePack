@@ -68,7 +68,7 @@ foreach ($f in Get-ChildItem $raw -File | Where-Object { $_.Extension -in '.png'
     [IO.File]::WriteAllText((Join-Path $itemDir "$name.json"), "{`"model`":{`"type`":`"minecraft:model`",`"model`":`"khyxrpg:item/skill/$name`"}}", $utf8)
 }
 
-[IO.File]::WriteAllText((Join-Path $pack 'pack.mcmeta'), '{"pack":{"pack_format":64,"supported_formats":[64,999],"description":"KhyxRPG Skill Icons"}}', $utf8)
+[IO.File]::WriteAllText((Join-Path $pack 'pack.mcmeta'), '{"pack":{"pack_format":64,"supported_formats":[64,999],"description":"KhyxRPG Skill Icons"},"overlays":{"entries":[{"formats":[64,83],"directory":"overlay_1_21_10"},{"formats":[84,87],"directory":"overlay_26_1_2"},{"formats":[88,96],"directory":"overlay_26_2"},{"formats":[97,999],"directory":"overlay_26_3"}]}}', $utf8)
 
 $zip = Join-Path $root 'KhyxRPG-Skills.zip'
 if (Test-Path $zip) { Remove-Item $zip -Force }
