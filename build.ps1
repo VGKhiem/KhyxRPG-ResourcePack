@@ -1,3 +1,4 @@
+param([switch]$RebuildIcons)
 # Build KhyxRPG skill-icon resource pack from raw\<class>_<key>.png (flat #FF00FF background).
 # Output: resourcepack\pack\ (source tree) and resourcepack\KhyxRPG-Skills.zip
 Add-Type -AssemblyName System.Drawing
@@ -63,7 +64,10 @@ function Convert-Icon([string]$src, [string]$dst) {
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 foreach ($f in Get-ChildItem $raw -File | Where-Object { $_.Extension -in '.png','.jpg' }) {
     $name = $f.BaseName
-    Convert-Icon $f.FullName (Join-Path $texDir "$name.png")
+    $dstPng = Join-Path $texDir "$name.png"
+    if ($RebuildIcons -or -not (Test-Path $dstPng)) {
+        Convert-Icon $f.FullName $dstPng
+    }
     [IO.File]::WriteAllText((Join-Path $modelDir "$name.json"), "{`"parent`":`"minecraft:item/generated`",`"textures`":{`"layer0`":`"khyxrpg:item/skill/$name`"}}", $utf8)
     [IO.File]::WriteAllText((Join-Path $itemDir "$name.json"), "{`"model`":{`"type`":`"minecraft:model`",`"model`":`"khyxrpg:item/skill/$name`"}}", $utf8)
 }
